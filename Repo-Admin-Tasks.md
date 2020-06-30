@@ -1,6 +1,8 @@
-# Required Status Check
+### Required Status Check
 
-***
+---
+
+
 Added feature to `master` branch to make sure tests must pass before merging.
 
 Steps:
